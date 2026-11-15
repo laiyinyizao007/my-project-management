@@ -1,11 +1,116 @@
 # GitHub 仓库数据库
 
-> 最后更新：2026-11-08 18:40 UTC  
-> 共 **176** 个仓库 ｜ 追踪 **109** 个 ｜ 本次重新分析 **1** 个（175 个命中缓存）
+> 最后更新：2026-11-15 19:34 UTC  
+> 共 **184** 个仓库 ｜ 追踪 **116** 个 ｜ 本次重新分析 **1** 个（183 个命中缓存）
 
 ---
 
-## ⭐ 追踪中的项目（109 个）
+## ⭐ 追踪中的项目（116 个）
+
+### 📦 Handover Docs (`handover-docs`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | 离职交接文档包：三个产品线的正式版交接文档 + 空白模板 |
+| 语言 | — |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（3 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-12 |
+| 最后实质提交 | 2026-11-12 final: v3.56 派生（全局复查原负责人待办） |
+
+### 🐍 Claude Config (`claude-config`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | 跨系统共享的 Claude Code 全局配置 |
+| 语言 | Python |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（3 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-12 |
+| 最后实质提交 | 2026-11-12 chore: link.ps1 改存 UTF-8 BOM 以兼容 PowerSh |
+
+### ⚡ Capital Generation (`capital-generation`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | DSH插件：面向中国股市散户的金融投资智能体。Next-Gen AI-Driven Capital Generation. |
+| 语言 | JavaScript |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（4 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-11 |
+| 最后实质提交 | 2026-11-11 feat!: fork 重命名为 dsh-workbench-automatio |
+
+### 🧠 LifeOS (`lovable-life-hub`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | Event-driven personal management system that aggregates scattered messages into structured tasks, schedules, and knowledge entries via LLM-orchestrated workflows. |
+| 语言 | TypeScript |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（5 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-11 |
+| 最后实质提交 | 2026-11-10 fix(dsh): M7 动态预算裁剪——回合超时按云端真实剩余预算收紧 |
+
+### 📦 Superagent Playground (`superagent-playground`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | playground for dsh-superagent end-to-end test |
+| 语言 | — |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（5 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-11-10 Initial commit |
+
+### ⚡ Dsh Remote (`dsh-remote`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | Remote-work assistant for DeepSeek Harness (DSH): SSH into any machine, pick a remote workspace, and work on it with 22 rw_* tools, conflict-aware SFTP mirror, embedded PTY terminal, port forwarding, and multi-hop jumps - under the same sandbox policy as a local session. |
+| 语言 | JavaScript |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（5 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-11-10 docs(readme): slim the front page — long |
+
+### 🚀 Arksu (`arksusdemo`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | AI-powered occupational health management system demo, compliant with GBZ 188-2025. |
+| 语言 | TypeScript |
+| Stars | 1 |
+| 质量评分 | 30 / 60 |
+| 活跃度 | 最近活跃（5 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-11-10 merge: 同步 arksusdemo1/wj 的 Lovable 更新（20 |
 
 ### ⚡ Dsh Desktop Responsive (`dsh-desktop-responsive`) *(缓存)*
 
@@ -15,11 +120,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（0 天前）|
+| 活跃度 | 最近活跃（7 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-08 feat(phone): the service answers what th |
 
 ### ⚡ Dsh Messenger Gateway (`dsh-messenger-gateway`) *(缓存)*
@@ -30,11 +135,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（1 天前）|
+| 活跃度 | 最近活跃（8 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-07 fix: internal calls must use the address |
 
 ### ⚡ Dsh Audio Keepalive (`dsh-audio-keepalive`) *(缓存)*
@@ -45,11 +150,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（1 天前）|
+| 活跃度 | 最近活跃（8 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-07 chore: stop tracking the dependencies an |
 
 ### 🐹 Xiaohongshu Mcp (`xiaohongshu-mcp`) *(缓存)*
@@ -60,11 +165,11 @@
 | 语言 | Go |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 merge: 草稿箱功能（save_as_draft + list_drafts |
 
 ### 📦 Xiao Speech2chatgpt Local (`xiao-speech2chatgpt-local`) *(缓存)*
@@ -75,11 +180,11 @@
 | 语言 | C |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore(security): 移除 Google 服务账号密钥并加入忽略规则 |
 
 ### 📦 Wsl Env (`wsl-env`) *(缓存)*
@@ -90,11 +195,11 @@
 | 语言 | PowerShell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 docs: 新增基础版 PROJECTWIKI.md 项目知识库 |
 
 ### 🐍 Portfolio (`portfolio`) *(缓存)*
@@ -105,11 +210,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 同步各卡片提交数（README 更新带来的新提交） |
 
 ### 🐍 Minutes Local (`minutes-local`) *(缓存)*
@@ -120,27 +225,12 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat(asr): 接入 Qwen ASR 与 ESP32-S3 音频链路 |
-
-### 🧠 LifeOS (`lovable-life-hub`) *(缓存)*
-
-| 项目 | 值 |
-|------|-----|
-| 描述 | Event-driven personal management system that aggregates scattered messages into structured tasks, schedules, and knowledge entries via LLM-orchestrated workflows. |
-| 语言 | TypeScript |
-| Stars | 1 |
-| 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
-| README | ✅ |
-| 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-11-06 Merge pull request #44 from laiyinyizao0 |
 
 ### 🐍 Feishu Sync (`feishu-sync`) *(缓存)*
 
@@ -150,11 +240,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 refactor: 聊天导出统一放到 chat-export/（group 群聊 |
 
 ### 📦 Codex Cc Arksus (`codex-cc-arksus`) *(缓存)*
@@ -165,27 +255,12 @@
 | 语言 | PowerShell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 docs: 更新安装说明与脚本 |
-
-### 🐍 Claude Config (`claude-config`) *(缓存)*
-
-| 项目 | 值 |
-|------|-----|
-| 描述 | 跨系统共享的 Claude Code 全局配置 |
-| 语言 | Python |
-| Stars | 1 |
-| 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
-| README | ✅ |
-| 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-11-06 feat(skills): 新增 dsh/feishu-chat-export  |
 
 ### 📦 Claude-Code-Zen-mcp-Skill-Work (`Claude-Code-Zen-mcp-Skill-Work`) *(缓存)*
 
@@ -195,11 +270,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: 新增 zen 配置安装脚本 |
 
 ### 📦 civic-mind2 (`civic-mind2`) *(缓存)*
@@ -210,11 +285,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 将 .next 构建产物完整移出版本控制（191 个文件） |
 
 ### 📦 Bailian Speech Demo Local (`bailian-speech-demo-local`) *(缓存)*
@@ -225,11 +300,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 docs: 补全 PROJECTWIKI.md 内容（修复上次提交为空文件） |
 
 ### 🎨 Avery Pixel Cv (`avery-pixel-cv`) *(缓存)*
@@ -240,11 +315,11 @@
 | 语言 | CSS |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: 新增 context 层并重构赛博朋克 CV 界面 |
 
 ### 🐍 Autodiary Main (`AutoDiary-main`) *(缓存)*
@@ -255,27 +330,12 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 重组 AutoDiary 归档目录结构 |
-
-### 🚀 Arksu (`arksusdemo`) *(缓存)*
-
-| 项目 | 值 |
-|------|-----|
-| 描述 | AI-powered occupational health management system demo, compliant with GBZ 188-2025. |
-| 语言 | TypeScript |
-| Stars | 1 |
-| 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
-| README | ✅ |
-| 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-11-06 Merge remote-tracking branch 'arksusdemo |
 
 ### 📦 resume-renew (`resume-renew`) *(缓存)*
 
@@ -285,11 +345,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 redroid-manager (`redroid-manager`) *(缓存)*
@@ -300,11 +360,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 racknerdVPN (`racknerdVPN`) *(缓存)*
@@ -315,11 +375,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 pixelclaw (`pixelclaw`) *(缓存)*
@@ -330,11 +390,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 🐍 Github Profile Manager (`github-profile-manager`) *(缓存)*
@@ -345,11 +405,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 🐍 Ffuf Claude Skill (`ffuf_claude_skill`) *(缓存)*
@@ -360,11 +420,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 esp32-s3-sense-homeassistant-autodiary (`esp32-s3-sense-homeassistant-autodiary`) *(缓存)*
@@ -375,11 +435,11 @@
 | 语言 | C++ |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### ⚡ Dell Control (`dell-control`) *(缓存)*
@@ -390,11 +450,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 🐚 Cc On Lifeos (`cc-on-lifeos`) *(缓存)*
@@ -405,11 +465,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📓 Obsidian Second Brain (`obs-averivendell`) *(缓存)*
@@ -420,11 +480,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 chore: 整理项目结构 —— 文档归位 docs/、脚本归位 scripts |
 
 ### 📦 n8n-workflows (`n8n-workflows`) *(缓存)*
@@ -435,11 +495,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 chore(security): 移除 workflow 中的明文 API ke |
 
 ### 🐍 Github Weekly Progress (`github-weekly-progress`) *(缓存)*
@@ -450,11 +510,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 test: 补充敏感信息脱敏器测试用例 |
 
 ### 📦 claude-code-skills (`claude-code-skills`) *(缓存)*
@@ -465,11 +525,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 chore: 更新子模块指针 |
 
 ### 📦 averivendell-projects (`averivendell-projects`) *(缓存)*
@@ -480,11 +540,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 chore(security): 移除配置文件中的明文凭据 |
 
 ### ⚡ Dsh Desktop (`dsh-desktop`) *(缓存)*
@@ -495,11 +555,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 docs(fork): note upstream #831/#833 and  |
 
 ### 📦 averypiopenclaw (`averypiopenclaw`) *(缓存)*
@@ -510,11 +570,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 remove probe artifact |
 
 ### 📦 Mnemon Memory (`mnemon-memory`) *(缓存)*
@@ -525,11 +585,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（9 天前）|
+| 活跃度 | 最近活跃（16 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-10-30 Initial commit |
 
 ### 📦 MediaCrawler (`MediaCrawler`) *(缓存)*
@@ -540,11 +600,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（30 天前）|
+| 活跃度 | 最近活跃（37 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-10-09 docs: README 新增 AtomGit 挂件 |
 
 ### 📦 lifeOS (`lifeOS`) *(缓存)*
@@ -555,11 +615,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（52 天前）|
+| 活跃度 | 最近活跃（59 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-17 ﻿chore(release): three-project merge (v1 |
 
 ### 📦 wechat-bot (`wechat-bot`) *(缓存)*
@@ -570,11 +630,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（69 天前）|
+| 活跃度 | 最近活跃（76 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-31 feat(archive): add wechat-ingest content |
 
 ### 📦 prismtek-atomic-ui (`prismtek-atomic-ui`) *(缓存)*
@@ -585,11 +645,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（69 天前）|
+| 活跃度 | 最近活跃（76 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-31 feat(ui): align entry points with v1.6 p |
 
 ### 📦 test-api (`test-api`) *(缓存)*
@@ -600,11 +660,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat: 添加 Gemini API 测试 + 扩展 httpbin 测试和环 |
 
 ### 📦 rules_template (`rules_template`) *(缓存)*
@@ -615,11 +675,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat(merge): merge 5 rules repos into ar |
 
 ### 📦 openclaw-custom-api (`openclaw-custom-api`) *(缓存)*
@@ -630,11 +690,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat: OpenClaw 自定义 API 代理配置工具集 |
 
 ### 📦 laiyinyizao007 (`laiyinyizao007`) *(缓存)*
@@ -645,11 +705,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 fix: table layout for stats, fix trophy  |
 
 ### 📦 homeassistant-manager (`homeassistant-manager`) *(缓存)*
@@ -660,11 +720,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat: Home Assistant Docker 容器 GUI 管理器 |
 
 ### 📦 duplicati-range (`duplicati-range`) *(缓存)*
@@ -675,11 +735,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat: 树莓派 Duplicati 容错备份方案 |
 
 ### 📦 averypi-obsidian (`averypi-obsidian`) *(缓存)*
@@ -690,11 +750,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat(merge): merge ObsidianPortobello in |
 
 ### 📦 AIslave (`AIslave`) *(缓存)*
@@ -705,11 +765,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat(archive): merge sleepless-agent int |
 
 ### 📦 260131patent (`260131patent`) *(缓存)*
@@ -720,11 +780,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（73 天前）|
+| 活跃度 | 最近活跃（80 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-27 docs: 修正 CHANGELOG 的 GitHub 链接占位符 |
 
 ### 📦 awesome-claude-code-subagents (`awesome-claude-code-subagents`) *(缓存)*
@@ -735,11 +795,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 最近活跃（88 天前）|
+| 活跃度 | 一般活跃（95 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 处置建议 | 建议删除 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-12 Merge pull request #308 from VoltAgent/f |
 
 ### 📦 20260405approval-ment-main (`20260405approval-ment-main`) *(缓存)*
@@ -750,11 +810,11 @@
 | 语言 | Vue |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（216 天前）|
+| 活跃度 | 一般活跃（223 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-04-06 style: 健康监护页面 UI 适配（绿色主题 + emoji 替换为扁平 i |
 
 ### 📦 clarity-briefing-hub (`clarity-briefing-hub`) *(缓存)*
@@ -765,11 +825,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（219 天前）|
+| 活跃度 | 一般活跃（226 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-04-03 Remove approval-ment-main reference proj |
 
 ### 📦 system-blueprint-studio (`system-blueprint-studio`) *(缓存)*
@@ -780,11 +840,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（223 天前）|
+| 活跃度 | 一般活跃（230 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-03-30 docs: add mini-program screenshots to ph |
 
 ### 🐍 Fork Pywxdump (`fork-pywxdump`) *(缓存)*
@@ -795,11 +855,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（224 天前）|
+| 活跃度 | 一般活跃（231 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议删除 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-03-29 chore: 添加 .DS_Store 到 .gitignore 并移除跟踪 |
 
 ### 📦 arksus-yunzeanquan (`arksus-yunzeanquan`) *(缓存)*
@@ -810,11 +870,11 @@
 | 语言 | HTML |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（226 天前）|
+| 活跃度 | 一般活跃（233 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-03-27 chore: 添加 .gitignore 忽略 system-blueprint |
 
 ### 📦 Antigravity-Manager (`Antigravity-Manager`) *(缓存)*
@@ -825,11 +885,11 @@
 | 语言 | Rust |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（282 天前）|
+| 活跃度 | 一般活跃（289 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-01-30 docs: update changelog for v4.0.10 with  |
 
 ### 📦 awesome-claude-code (`awesome-claude-code`) *(缓存)*
@@ -840,11 +900,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 一般活跃（347 天前）|
+| 活跃度 | 一般活跃（354 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2025-11-26 feat: add comprehensive resource managem |
 
 ### 📦 SolidGPT (`SolidGPT`) *(缓存)*
@@ -855,12 +915,27 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 30 / 60 |
-| 活跃度 | 长期未维护（665 天前）|
+| 活跃度 | 长期未维护（672 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2025-01-12 Update README.md (#110) |
+
+### ⚡ Projecthub (`projectHub`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | 项目管理工作台 |
+| 语言 | JavaScript |
+| Stars | 1 |
+| 质量评分 | 25 / 60 |
+| 活跃度 | 最近活跃（6 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-11-09 fix: 版本号过期时不能改 GitHub —— 409 是在写完之后才抛的 |
 
 ### ⚙️ Xiao Esp32s3 Sense (`xiao-esp32s3-sense`) *(缓存)*
 
@@ -870,11 +945,11 @@
 | 语言 | C++ |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: 优化麦克风模块并补充项目文档 |
 
 ### 🐍 Sleepless Agent Local (`sleepless-agent-local`) *(缓存)*
@@ -885,11 +960,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: docs: 添加文档 devcontainer.json, DEP |
 
 ### 📦 openclawinlifeos (`openclawinlifeos`) *(缓存)*
@@ -900,11 +975,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 更新 xiaohongshu-mcp 子模块指针（草稿箱功能已合并 |
 
 ### 📘 Mimo2codex Local (`mimo2codex-local`) *(缓存)*
@@ -915,11 +990,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 更新 web 端依赖 |
 
 ### 🐍 Light Ai (`light-ai`) *(缓存)*
@@ -930,11 +1005,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 Merge https://github.com/thefilesareinth |
 
 ### ⚙️ Autodiary Autodiary (`AutoDiary-Autodiary`) *(缓存)*
@@ -945,11 +1020,11 @@
 | 语言 | C++ |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: AutoDiary v1.0 迭代（后端/固件/前端） |
 
 ### 🤖 GitHub RAG Agent (`mygithubprojectagent`) *(缓存)*
@@ -960,11 +1035,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（5 天前）|
+| 活跃度 | 最近活跃（12 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-03 chore(security): 移除测试夹具中的明文凭据 |
 
 ### 📦 wechat-ingest (`wechat-ingest`) *(缓存)*
@@ -975,14 +1050,14 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 25 / 60 |
-| 活跃度 | 最近活跃（68 天前）|
+| 活跃度 | 最近活跃（75 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-01 chore: sync local changes |
 
-### 🗂️ Project Management (`my-project-management`) *(缓存)*
+### 🐍 Invest (`invest`) *(缓存)*
 
 | 项目 | 值 |
 |------|-----|
@@ -994,8 +1069,53 @@
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-11-08 fix: 自动分发改为幂等 —— 内容一致就不提交 |
+| 最近推送 | 2026-11-15 |
+| 最后实质提交 | 2026-11-15 Merge pull request #45 from laiyinyizao0 |
+
+### 📘 Pixel Petal Review (`pixel-petal-review`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | — |
+| 语言 | TypeScript |
+| Stars | 1 |
+| 质量评分 | 20 / 60 |
+| 活跃度 | 最近活跃（2 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-13 |
+| 最后实质提交 | 2026-11-13 改为面包屑样式 |
+
+### 📘 Atomic Craft Ui 5bcebc69 (`atomic-craft-ui-5bcebc69`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | — |
+| 语言 | TypeScript |
+| Stars | 1 |
+| 质量评分 | 20 / 60 |
+| 活跃度 | 最近活跃（3 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-12 |
+| 最后实质提交 | 2026-11-12 fix: 意向不再被当成工单统计与展示（首页例外、客户端工单列表） |
+
+### 🗂️ Project Management (`my-project-management`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | — |
+| 语言 | Python |
+| Stars | 1 |
+| 质量评分 | 20 / 60 |
+| 活跃度 | 最近活跃（5 天前）|
+| README | ✅ |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-11-10 fix: 全量刷新的时间标记等成功后再写（补上 auto-mode 那半段） |
 
 ### 🐍 Video Remix (`video-remix`) *(缓存)*
 
@@ -1005,11 +1125,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 📦 stagegate-flow-45 (`stagegate-flow-45`) *(缓存)*
@@ -1020,11 +1140,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 Merge https://github.com/laiyinyizao007/ |
 
 ### 📘 Remix Of Carbon Compass (`remix-of-carbon-compass`) *(缓存)*
@@ -1035,11 +1155,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 Initial commit from remix |
 
 ### 🐍 Notion Analysis (`notion-analysis`) *(缓存)*
@@ -1050,11 +1170,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 📦 minesweeper-multiplayer (`minesweeper-multiplayer`) *(缓存)*
@@ -1065,11 +1185,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 Merge branch 'main' of https://github.co |
 
 ### 🐚 Migration Scripts (`migration-scripts`) *(缓存)*
@@ -1080,11 +1200,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 📦 green-compass-net (`green-compass-net`) *(缓存)*
@@ -1095,11 +1215,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 docs(wiki): 补充数字孪生状态说明与 11 个业务模块路由表 |
 
 ### 📘 Carbon Compass (`carbon-compass`) *(缓存)*
@@ -1110,27 +1230,12 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 Suspension checkpoint: agent work auto-s |
-
-### 📘 Atomic Craft Ui 5bcebc69 (`atomic-craft-ui-5bcebc69`) *(缓存)*
-
-| 项目 | 值 |
-|------|-----|
-| 描述 | — |
-| 语言 | TypeScript |
-| Stars | 1 |
-| 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
-| README | ✅ |
-| 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-11-06 feat(admin): 设备台账新增排产状态 |
 
 ### 📦 wewe-rss-data (`wewe-rss-data`) *(缓存)*
 
@@ -1140,11 +1245,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 pi-monitor (`pi-monitor`) *(缓存)*
@@ -1155,11 +1260,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 jobsearch (`jobsearch`) *(缓存)*
@@ -1170,11 +1275,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（4 天前）|
+| 活跃度 | 最近活跃（11 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-04 docs: README 最佳实践更新 + 敏感信息移入 .env |
 
 ### 📦 20260131sdcard (`20260131sdcard`) *(缓存)*
@@ -1185,11 +1290,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 security: 脱敏归档副本中的明文 API Key |
 
 ### 📦 atomic-craft-ui (`atomic-craft-ui`) *(缓存)*
@@ -1200,12 +1305,27 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（17 天前）|
+| 活跃度 | 最近活跃（24 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-10-22 fix: 补上 5564a87a 的代码审查发现（codex-code-revi |
+
+### 📦 dotfiles-private (`dotfiles-private`) *(缓存)*
+
+| 项目 | 值 |
+|------|-----|
+| 描述 | Claude Code dotfiles & dev workflow automation |
+| 语言 | Python |
+| Stars | 1 |
+| 质量评分 | 20 / 60 |
+| 活跃度 | 最近活跃（57 天前）|
+| README | — |
+| 已在 profile.md | — |
+| 处置建议 | 建议保留 |
+| 最近推送 | 2026-11-10 |
+| 最后实质提交 | 2026-09-19 refactor(rules): P2/P4 Ref-Triggering 收窄 |
 
 ### 📦 pixelclaw-pilot (`pixelclaw-pilot`) *(缓存)*
 
@@ -1215,11 +1335,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（51 天前）|
+| 活跃度 | 最近活跃（58 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-18 feat: connect frontend to real API (Clou |
 
 ### 🌐 Digital Twin (`my-digital-twin-8cc5688b`) *(缓存)*
@@ -1230,11 +1350,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（58 天前）|
+| 活跃度 | 最近活跃（65 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-11 merge: lovable-sync UI updates into main |
 
 ### 📘 Arksusdemo1 (`arksusdemo1`) *(缓存)*
@@ -1245,11 +1365,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（58 天前）|
+| 活跃度 | 最近活跃（65 天前）|
 | README | ✅ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-11 docs: add archive notice to README |
 
 ### 🌿 Green Compass (`green-compass-net-f3505092`) *(缓存)*
@@ -1260,7 +1380,7 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 20 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | — |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
@@ -1275,11 +1395,11 @@
 | 语言 | PowerShell |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: 新增异步任务完成脚本 |
 
 ### ⚡ Game Tank Local (`game-tank-local`) *(缓存)*
@@ -1290,11 +1410,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 feat: 新增 AI 对战演示页 |
 
 ### 🐍 Employee Assessment Table (`employee-assessment-table`) *(缓存)*
@@ -1305,11 +1425,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 docs: 更新员工考核表 v8 |
 
 ### 📦 Autodiary Archive (`AutoDiary-archive`) *(缓存)*
@@ -1320,11 +1440,11 @@
 | 语言 | C |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 重组归档目录结构 |
 
 ### 📦 averivendell-others (`averivendell-others`) *(缓存)*
@@ -1335,27 +1455,12 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 security: 脱敏归档副本中的明文 API Key |
-
-### 📦 dotfiles-private (`dotfiles-private`) *(缓存)*
-
-| 项目 | 值 |
-|------|-----|
-| 描述 | Claude Code dotfiles & dev workflow automation |
-| 语言 | Python |
-| Stars | 1 |
-| 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（50 天前）|
-| README | ❌ |
-| 已在 profile.md | — |
-| 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
-| 最后实质提交 | 2026-09-19 refactor(rules): P2/P4 Ref-Triggering 收窄 |
 
 ### 📦 telegram (`telegram`) *(缓存)*
 
@@ -1365,11 +1470,11 @@
 | 语言 | JavaScript |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 最近活跃（72 天前）|
+| 活跃度 | 最近活跃（79 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-08-28 feat(bots): merge 5 telegram bot repos i |
 
 ### 📦 tools (`tools`) *(缓存)*
@@ -1380,11 +1485,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 一般活跃（347 天前）|
+| 活跃度 | 一般活跃（354 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2025-11-26 docs: migrate OpenAI config to system en |
 
 ### 📦 claude (`claude`) *(缓存)*
@@ -1395,11 +1500,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 15 / 60 |
-| 活跃度 | 一般活跃（347 天前）|
+| 活跃度 | 一般活跃（354 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2025-11-26 docs: add automation-research project do |
 
 ### 📦 Autodiary (`AutoDiary`) *(本次更新)*
@@ -1410,11 +1515,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 10 / 60 |
-| 活跃度 | 最近活跃（0 天前）|
+| 活跃度 | 最近活跃（5 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | —  |
 
 ### 🐍 Test Codex (`test-codex`) *(缓存)*
@@ -1425,11 +1530,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 10 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 test: 新增测试脚本 |
 
 ### 📦 Notion Integration (`notion-integration`) *(缓存)*
@@ -1440,11 +1545,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 10 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 添加 package.json 与依赖锁文件 |
 
 ### 🐍 Mp4resolve (`MP4resolve`) *(缓存)*
@@ -1455,11 +1560,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 10 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 test: 新增 rembg 背景移除测试脚本 |
 
 ### 🐍 Ai Workspace (`ai-workspace`) *(缓存)*
@@ -1470,11 +1575,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 10 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 移除 sleepless-agent 子模块 |
 
 ### 🐚 Research Archives (`research-archives`) *(缓存)*
@@ -1485,11 +1590,11 @@
 | 语言 | Shell |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 📦 Lisahost (`lisahost`) *(缓存)*
@@ -1500,11 +1605,11 @@
 | 语言 | PowerShell |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 🐍 Klugai Codex Proxy (`klugai-codex-proxy`) *(缓存)*
@@ -1515,11 +1620,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### ⚙️ Diary1.0 (`diary1.0`) *(缓存)*
@@ -1530,11 +1635,11 @@
 | 语言 | C++ |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 🐍 Api Tester (`api-tester`) *(缓存)*
@@ -1545,11 +1650,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（2 天前）|
+| 活跃度 | 最近活跃（9 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-06 chore: 初始化仓库，纳入版本管理 |
 
 ### 📦 openclaw-backup-20260414 (`openclaw-backup-20260414`) *(缓存)*
@@ -1560,11 +1665,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 docs: 附凭据轮换清单 |
 
 ### 📦 merge-workspace (`merge-workspace`) *(缓存)*
@@ -1575,11 +1680,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（6 天前）|
+| 活跃度 | 最近活跃（13 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-11-02 security: 脱敏归档副本中的明文 API Key |
 
 ### 📦 vpn-device-manager (`vpn-device-manager`) *(缓存)*
@@ -1590,11 +1695,11 @@
 | 语言 | TypeScript |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（67 天前）|
+| 活跃度 | 最近活跃（74 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-02 chore: initial commit |
 
 ### 📦 redroid-agent (`redroid-agent`) *(缓存)*
@@ -1605,11 +1710,11 @@
 | 语言 | Python |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（67 天前）|
+| 活跃度 | 最近活跃（74 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-02 chore: initial commit |
 
 ### 📦 obsidian-mcp-docker (`obsidian-mcp-docker`) *(缓存)*
@@ -1620,11 +1725,11 @@
 | 语言 | — |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（67 天前）|
+| 活跃度 | 最近活跃（74 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-02 chore: initial commit |
 
 ### 📦 Hardware (`Hardware`) *(缓存)*
@@ -1635,119 +1740,127 @@
 | 语言 | C |
 | Stars | 1 |
 | 质量评分 | 5 / 60 |
-| 活跃度 | 最近活跃（67 天前）|
+| 活跃度 | 最近活跃（74 天前）|
 | README | ❌ |
 | 已在 profile.md | — |
 | 处置建议 | 建议保留 |
-| 最近推送 | 2026-11-08 |
+| 最近推送 | 2026-11-10 |
 | 最后实质提交 | 2026-09-02 chore: initial commit |
 
 ---
 
-## 📋 所有仓库（176 个，按质量分排序）
+## 📋 所有仓库（184 个，按质量分排序）
 
 | 仓库名 | 语言 | 质量分 | 活跃度 | Stars | README | Profile | 追踪 | 处置 | 最近推送 | 最后实质提交 |
 |--------|------|--------|--------|-------|--------|---------|------|------|----------|----------------|
-| `dsh-desktop-responsive` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `dsh-messenger-gateway` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `dsh-audio-keepalive` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `xiaohongshu-mcp` | Go | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `xiao-speech2chatgpt-local` | C | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `wsl-env` | PowerShell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `portfolio` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `minutes-local` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `lovable-life-hub` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `feishu-sync` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `codex-cc-arksus` | PowerShell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `claude-config` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `Claude-Code-Zen-mcp-Skill-Work` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `civic-mind2` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `bailian-speech-demo-local` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `avery-pixel-cv` | CSS | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `AutoDiary-main` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `arksusdemo` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `resume-renew` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `redroid-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `racknerdVPN` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `pixelclaw` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `github-profile-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `ffuf_claude_skill` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `esp32-s3-sense-homeassistant-autodiary` | C++ | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `dell-control` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `cc-on-lifeos` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `obs-averivendell` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `n8n-workflows` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `github-weekly-progress` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `claude-code-skills` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `averivendell-projects` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `dsh-desktop` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `averypiopenclaw` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `mnemon-memory` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `MediaCrawler` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `lifeOS` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `wechat-bot` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `prismtek-atomic-ui` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `test-api` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `rules_template` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `openclaw-custom-api` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `laiyinyizao007` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `homeassistant-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `duplicati-range` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `averypi-obsidian` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `AIslave` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `260131patent` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `awesome-claude-code-subagents` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `20260405approval-ment-main` | Vue | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `clarity-briefing-hub` | TypeScript | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `system-blueprint-studio` | TypeScript | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `fork-pywxdump` | Python | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议删除 | 2026-11-08 |
-| `arksus-yunzeanquan` | HTML | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `Antigravity-Manager` | Rust | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `awesome-claude-code` | Python | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `SolidGPT` | Python | 30/60 | 长期未维护 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `xiao-esp32s3-sense` | C++ | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `sleepless-agent-local` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `openclawinlifeos` | Shell | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `mimo2codex-local` | TypeScript | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `light-ai` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `AutoDiary-Autodiary` | C++ | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `mygithubprojectagent` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `blank-canvas-local` | TypeScript | 25/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-08 |
-| `wechat-ingest` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `aws-skills` | Python | 25/60 | 一般活跃 | 0 | ✅ | — | — | 建议删除 | 2026-11-08 |
-| `github-explorer` | — | 25/60 | 一般活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-08 |
-| `claude-epub-skill` | Python | 25/60 | 长期未维护 | 0 | ✅ | — | — | 建议删除 | 2026-11-08 |
-| `my-project-management` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `video-remix` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `stagegate-flow-45` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `remix-of-carbon-compass` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `notion-analysis` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `minesweeper-multiplayer` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `migration-scripts` | Shell | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `green-compass-net` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `carbon-compass` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `atomic-craft-ui-5bcebc69` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `wewe-rss-data` | — | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `pi-monitor` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `jobsearch` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `20260131sdcard` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `atomic-craft-ui` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `projectHub` | JavaScript | 20/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-08 |
-| `pixelclaw-pilot` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `my-digital-twin-8cc5688b` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `arksusdemo1` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `handover-docs` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-12 |
+| `claude-config` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-12 |
+| `capital-generation` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-11 |
+| `lovable-life-hub` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-11 |
+| `superagent-playground` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dsh-remote` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `arksusdemo` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dsh-desktop-responsive` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dsh-messenger-gateway` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dsh-audio-keepalive` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `xiaohongshu-mcp` | Go | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `xiao-speech2chatgpt-local` | C | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `wsl-env` | PowerShell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `portfolio` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `minutes-local` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `feishu-sync` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `codex-cc-arksus` | PowerShell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `Claude-Code-Zen-mcp-Skill-Work` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `civic-mind2` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `bailian-speech-demo-local` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `avery-pixel-cv` | CSS | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `AutoDiary-main` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `resume-renew` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `redroid-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `racknerdVPN` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `pixelclaw` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `github-profile-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `ffuf_claude_skill` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `esp32-s3-sense-homeassistant-autodiary` | C++ | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dell-control` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `cc-on-lifeos` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `obs-averivendell` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `n8n-workflows` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `github-weekly-progress` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `claude-code-skills` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `averivendell-projects` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dsh-desktop` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `averypiopenclaw` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `mnemon-memory` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `MediaCrawler` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `lifeOS` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `wechat-bot` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `prismtek-atomic-ui` | TypeScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `test-api` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `rules_template` | JavaScript | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `openclaw-custom-api` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `laiyinyizao007` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `homeassistant-manager` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `duplicati-range` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `averypi-obsidian` | Shell | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `AIslave` | Python | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `260131patent` | — | 30/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `awesome-claude-code-subagents` | Shell | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议删除 | 2026-11-10 |
+| `20260405approval-ment-main` | Vue | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `clarity-briefing-hub` | TypeScript | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `system-blueprint-studio` | TypeScript | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `fork-pywxdump` | Python | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议删除 | 2026-11-10 |
+| `arksus-yunzeanquan` | HTML | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `Antigravity-Manager` | Rust | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `awesome-claude-code` | Python | 30/60 | 一般活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `SolidGPT` | Python | 30/60 | 长期未维护 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `projectHub` | JavaScript | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `bisheng` | Python | 25/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-12 |
+| `xiao-esp32s3-sense` | C++ | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `sleepless-agent-local` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `openclawinlifeos` | Shell | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `mimo2codex-local` | TypeScript | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `light-ai` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `AutoDiary-Autodiary` | C++ | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `approval-ment` | Vue | 25/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-10 |
+| `mygithubprojectagent` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `blank-canvas-local` | TypeScript | 25/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-10 |
+| `wechat-ingest` | Python | 25/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `aws-skills` | Python | 25/60 | 一般活跃 | 0 | ✅ | — | — | 建议删除 | 2026-11-10 |
+| `github-explorer` | — | 25/60 | 长期未维护 | 0 | ✅ | — | — | 建议保留 | 2026-11-10 |
+| `claude-epub-skill` | Python | 25/60 | 长期未维护 | 0 | ✅ | — | — | 建议删除 | 2026-11-10 |
+| `invest` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-15 |
+| `pixel-petal-review` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-13 |
+| `atomic-craft-ui-5bcebc69` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-12 |
+| `my-project-management` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `video-remix` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `stagegate-flow-45` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `remix-of-carbon-compass` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `notion-analysis` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `minesweeper-multiplayer` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `migration-scripts` | Shell | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `green-compass-net` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `carbon-compass` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `wewe-rss-data` | — | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `pi-monitor` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `jobsearch` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `20260131sdcard` | Python | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `atomic-craft-ui` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `dotfiles-private` [归档] | Python | 20/60 | 最近活跃 | 1 | — | — | ⭐ | 建议保留 | 2026-11-10 |
+| `pixelclaw-pilot` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `my-digital-twin-8cc5688b` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `arksusdemo1` | TypeScript | 20/60 | 最近活跃 | 1 | ✅ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `green-compass-net-f3505092` [归档] | TypeScript | 20/60 | 最近活跃 | 1 | — | — | ⭐ | 建议保留 | 2026-08-28 |
-| `darwin-agent` | Python | 20/60 | 一般活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-08 |
-| `memory-tests` | PowerShell | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `game-tank-local` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `employee-assessment-table` | Python | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `AutoDiary-archive` | C | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `averivendell-others` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `dotfiles-private` | Python | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `darwin-agent` | Python | 20/60 | 一般活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-10 |
+| `memory-tests` | PowerShell | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `game-tank-local` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `employee-assessment-table` | Python | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `AutoDiary-archive` | C | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `averivendell-others` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `my-digital-twin` [归档] | TypeScript | 15/60 | 最近活跃 | 0 | — | — | — | 建议保留 | 2026-09-11 |
 | `issuefighter` [归档] | — | 15/60 | 最近活跃 | 0 | — | — | — | 建议保留 | 2026-09-10 |
-| `jiangnan-chem-design` | PLpgSQL | 15/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-08 |
-| `telegram` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `jiangnan-chem-design` | PLpgSQL | 15/60 | 最近活跃 | 0 | ✅ | — | — | 建议保留 | 2026-11-10 |
+| `telegram` | JavaScript | 15/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `n8n-workflows-backup` [归档] | Shell | 15/60 | 最近活跃 | 0 | — | — | — | 建议保留 | 2026-08-28 |
 | `neng-tan-guidebook` [归档] | TypeScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2026-06-02 |
 | `cityvibe-audio-guide` [归档] | TypeScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2026-04-27 |
@@ -1762,18 +1875,18 @@
 | `pixel-fortune-hub` [归档] | TypeScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2026-01-01 |
 | `ailma-project` [归档] | Python | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-30 |
 | `integrations` [归档] | JavaScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-27 |
-| `tools` | Shell | 15/60 | 一般活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `claude` | Shell | 15/60 | 一般活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `tools` | Shell | 15/60 | 一般活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `claude` | Shell | 15/60 | 一般活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `config-test` [归档] | — | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-26 |
 | `claude-config-sync` [归档] | Shell | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-23 |
-| `averivendell-telegram-AnotherAvery_bot` [归档] | JavaScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-vibe-coding` [归档] | JavaScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-api-connection-tester` [归档] | JavaScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `notion-api-research` [归档] | JavaScript | 15/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-08 |
+| `averivendell-telegram-AnotherAvery_bot` [归档] | JavaScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-vibe-coding` [归档] | JavaScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-api-connection-tester` [归档] | JavaScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `notion-api-research` [归档] | JavaScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-08 |
 | `darwinRules` [归档] | — | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-04 |
 | `cline-global-rules` [归档] | PowerShell | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-04 |
 | `my-claude-code-setup` [归档] | — | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-01 |
-| `linear-cli-skill` | JavaScript | 15/60 | 长期未维护 | 0 | ✅ | — | — | 建议删除 | 2026-11-08 |
+| `linear-cli-skill` | JavaScript | 15/60 | 长期未维护 | 0 | ✅ | — | — | 建议删除 | 2026-11-10 |
 | `chrono-wear-ai-publish` [归档] | TypeScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-10-23 |
 | `figma-tools-collection` [归档] | JavaScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-09-30 |
 | `development-tools-collection` [归档] | Python | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-09-30 |
@@ -1787,37 +1900,37 @@
 | `wewe-rss` [归档] | TypeScript | 15/60 | 长期未维护 | 0 | — | — | — | 建议删除 | 2025-04-04 |
 | `unlocking-the-power-of-llms` [归档] | Shell | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2023-05-11 |
 | `rhinotools` [归档] | Python | 15/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2018-01-17 |
-| `AutoDiary` | — | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `test-codex` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `notion-integration` | — | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `MP4resolve` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `ai-workspace` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `AutoDiary` | — | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `test-codex` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `notion-integration` | — | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `MP4resolve` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `ai-workspace` | Python | 10/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `arksusdemo3` [归档] | — | 10/60 | 最近活跃 | 0 | — | — | — | 建议保留 | 2026-09-11 |
 | `arksusdemo2` [归档] | — | 10/60 | 最近活跃 | 0 | — | — | — | 建议保留 | 2026-09-11 |
-| `averivendell-telegram-AIworkHorse` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-rules` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-telegram-groupChat` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-telegram-botManagement` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-linux-learning-project` [归档] | Shell | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-github-mcp-research` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-cline-context-optimizer` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-backup-manager` [归档] | JavaScript | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `averivendell-wsl-vscode-diagnostics` [归档] | Shell | 10/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-telegram-AIworkHorse` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-rules` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-telegram-groupChat` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-telegram-botManagement` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-linux-learning-project` [归档] | Shell | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-github-mcp-research` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-cline-context-optimizer` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-backup-manager` [归档] | JavaScript | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
+| `averivendell-wsl-vscode-diagnostics` [归档] | Shell | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
 | `averivendell-rules_template_project` [归档] | — | 10/60 | 长期未维护 | 0 | — | — | — | 建议保留 | 2025-11-09 |
-| `research-archives` | Shell | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `lisahost` | PowerShell | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `klugai-codex-proxy` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `diary1.0` | C++ | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `api-tester` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `openclaw-backup-20260414` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `merge-workspace` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `vpn-device-manager` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `redroid-agent` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `obsidian-mcp-docker` | — | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
-| `Hardware` | C | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-08 |
+| `research-archives` | Shell | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `lisahost` | PowerShell | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `klugai-codex-proxy` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `diary1.0` | C++ | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `api-tester` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `openclaw-backup-20260414` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `merge-workspace` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `vpn-device-manager` | TypeScript | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `redroid-agent` | Python | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `obsidian-mcp-docker` | — | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
+| `Hardware` | C | 5/60 | 最近活跃 | 1 | ❌ | — | ⭐ | 建议保留 | 2026-11-10 |
 | `telegram-group-manager` [归档] | Python | 5/60 | 一般活跃 | 0 | — | — | — | 建议保留 | 2025-11-22 |
 | `rivenDell-Memory` [归档] | PowerShell | 5/60 | 长期未维护 | 0 | — | — | — | 建议归档 | 2025-11-06 |
-| `rules-revolution` | — | 5/60 | 长期未维护 | 0 | ❌ | — | — | 建议保留 | 2026-11-08 |
+| `rules-revolution` | — | 5/60 | 长期未维护 | 0 | ❌ | — | — | 建议保留 | 2026-11-10 |
 | `rivenDell-Notion` [归档] | — | 5/60 | 长期未维护 | 0 | — | — | — | 建议归档 | 2025-11-05 |
 | `rivenDell-DarwinAgent` [归档] | Python | 5/60 | 长期未维护 | 0 | — | — | — | 建议归档 | 2025-11-05 |
 | `sleepless-agent` [归档] | Python | 5/60 | 长期未维护 | 0 | — | — | — | 建议归档 | 2025-11-02 |
