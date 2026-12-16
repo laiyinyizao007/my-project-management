@@ -33,6 +33,13 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+# 只允许部署到本人名下的仓库，组织仓库（如公司仓库）一律拒绝
+$allowedOwner = (gh api user --jq '.login').Trim()
+$targetOwner  = ($TargetRepo -split '/')[0]
+if ($targetOwner -ine $allowedOwner) {
+    throw "拒绝部署：$TargetRepo 不属于 $allowedOwner。本脚本只用于个人仓库。"
+}
+
 . "$PSScriptRoot/common.ps1"
 $tokenResult  = Get-ProjectToken -ProjectToken $ProjectToken
 $ProjectToken = $tokenResult.Token
