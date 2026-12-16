@@ -94,6 +94,15 @@ jobs:
             local repo="$1"
             [[ "$repo" == "$SOURCE" ]] && return
 
+            # 只部署到 OWNER 本人名下的仓库。令牌能访问的组织仓库（如公司仓库）
+            # 一律跳过：不写文件、不设 secret/变量、不改 Actions 权限。
+            # 定时扫描、repository_dispatch、手动指定三条路径都经过这里。
+            local repo_owner="${repo%%/*}"
+            if [[ "${repo_owner,,}" != "${OWNER,,}" ]]; then
+              echo "🚫 ${repo}: 不属于 ${OWNER}，跳过"
+              return
+            fi
+
             # 检查 workflows 和 scripts 是否已全部存在
             local all_ok=true
             while IFS= read -r wf; do
@@ -152,9 +161,10 @@ jobs:
           if [[ -n "$TARGET" ]]; then
             deploy_to "$TARGET"
           else
-            # 定时扫描：遍历所有未归档仓库
+            # 定时扫描：遍历本人名下所有未归档仓库
             DEPLOYED=0
-            REPOS=$(gh api user/repos --paginate \
+            # affiliation=owner：只列本人名下的仓库，不含组织成员/协作者身份可见的仓库
+            REPOS=$(gh api "user/repos?affiliation=owner" --paginate \
               --jq '[.[] | select(.archived == false) | .full_name] | .[]')
             for repo in $REPOS; do
               deploy_to "$repo" && DEPLOYED=$((DEPLOYED + 1)) || true
